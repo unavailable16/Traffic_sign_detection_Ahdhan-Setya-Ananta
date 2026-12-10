@@ -2,11 +2,8 @@
 
 ```{=html}
 ```
-[![Tonton Video Penjelasan
-Proyek](https://youtu.be/8G1VcfBD-bs?si=wXMmPDD4JoPP46lH)]
+[![IMAGE ALT TEXT HERE](https://youtu.be/8G1VcfBD-bs?si=wXMmPDD4JoPP46lH)](https://youtu.be/8G1VcfBD-bs?si=wXMmPDD4JoPP46lH)
 
-**Video penjelasan proyek:** [Tonton di
-YouTube](https://youtu.be/8G1VcfBD-bs?si=wXMmPDD4JoPP46lH)
 
 ------------------------------------------------------------------------
 
