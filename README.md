@@ -308,7 +308,7 @@ Setelah training, siapkan gambar rambu dan sesuaikan variabel
 Contoh:
 
 ``` python
-IMAGE_PATH = "rambu4.jpg"
+IMAGE_PATH = "test_sample/rambu4.jpg"
 
 predictions = best_model.predict(
     source=IMAGE_PATH,
@@ -353,31 +353,25 @@ Contoh susunan:
 ``` text
 Traffic_Sign_YOLO_Project/
 │
-├── Traffic_Sign_Detection.ipynb
-├── requirements.txt
 ├── README.md
-├── .gitignore
+├── requirements.txt
+├── Traffic_Sign_Detection.ipynb
 │
-├── dataset/
-│   ├── train/
-│   │   ├── images/
-│   │   └── labels/
-│   ├── valid/
-│   │   ├── images/
-│   │   └── labels/
-│   ├── test/
-│   │   ├── images/
-│   │   └── labels/
-│   └── data.yaml
+├── app.py
+├── download_dataset.py
+├── predict.py
+├── train.py
+├── validate.py
 │
-├── runs/
-│   └── traffic_sign/
-│       └── yolo11n_traffic_sign_gpu_v2/
-│           └── weights/
-│               ├── best.pt
-│               └── last.pt
+├── yolo11n.pt
 │
-└── rambu4.jpg
+└── test_sample/
+    ├── rambu1.jpg
+    ├── rambu2.jpg
+    ├── rambu3.jpg
+    ├── rambu4.jpg
+    ├── rambu5.jpg
+    └── rambu6.jpg
 ```
 
 Nama folder dataset dan direktori hasil training mengikuti konfigurasi
@@ -418,20 +412,6 @@ Pastikan training selesai dan periksa folder `weights` pada direktori
 hasil training. Nama folder run dapat berbeda jika konfigurasi `project`
 atau `name` diubah.
 
-## 12. Catatan Sebelum Mengunggah ke GitHub
-
--   Sertakan notebook, `requirements.txt`, README, dan skrip pendukung
-    yang memang digunakan.
--   Jangan mengunggah API key, token, password, atau file `.env`.
--   Jangan mengunggah virtual environment `venv/`.
--   Pertimbangkan untuk tidak mengunggah seluruh dataset dan hasil
-    training jika ukurannya besar. Sertakan tautan sumber dataset dan
-    petunjuk pengunduhan.
--   Jika `best.pt` terlalu besar untuk Git biasa, gunakan GitHub
-    Releases atau penyimpanan file yang sesuai.
--   Patuhi lisensi dan ketentuan atribusi dataset.
--   Ganti `USERNAME`, `REPOSITORY`, `VIDEO_ID`, dan tautan unduhan model
-    dengan informasi repositori Anda sebelum dipublikasikan.
 
 ------------------------------------------------------------------------
 
