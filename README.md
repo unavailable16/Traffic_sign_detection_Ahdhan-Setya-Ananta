@@ -1,5 +1,6 @@
 # Deteksi Jenis Rambu Lalu Lintas Menggunakan YOLO11
 ```
+https://www.youtube.com/watch?v=8G1VcfBD-bs
 ```
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/8G1VcfBD-bs/0.jpg)](https://www.youtube.com/watch?v=8G1VcfBD-bs)
 
